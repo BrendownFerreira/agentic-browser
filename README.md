@@ -56,8 +56,8 @@ It is a **clean, agent-owned Chromium** (headless by default) that stops when th
 # From a clone of this repo:
 .\install\install.ps1 -Target all -From .
 
-# Or after you publish to GitHub (replace OWNER):
-# irm https://raw.githubusercontent.com/OWNER/agentic-browser/main/install/install.ps1 | iex
+# One-liner from GitHub:
+# irm https://raw.githubusercontent.com/BrendownFerreira/agentic-browser/main/install/install.ps1 | iex
 ```
 
 ### macOS / Linux
@@ -66,7 +66,7 @@ It is a **clean, agent-owned Chromium** (headless by default) that stops when th
 ./install/install.sh --target all --from .
 
 # Or:
-# curl -fsSL https://raw.githubusercontent.com/OWNER/agentic-browser/main/install/install.sh | bash
+# curl -fsSL https://raw.githubusercontent.com/BrendownFerreira/agentic-browser/main/install/install.sh | bash
 ```
 
 ### First commands
@@ -110,12 +110,12 @@ Managed copy (source of truth for the CLI):
 .\install\install.ps1 -Target grok -From .
 
 # Update from GitHub later
-.\install\update.ps1 -RepoUrl https://github.com/OWNER/agentic-browser.git -Ref main
+.\install\update.ps1 -RepoUrl https://github.com/BrendownFerreira/agentic-browser.git -Ref main
 ```
 
 ```bash
 ./install/install.sh --target claude --from .
-./install/update.sh   # after OWNER is set in the script / env
+./install/update.sh   
 ```
 
 ---

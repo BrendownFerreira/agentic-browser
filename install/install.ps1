@@ -1,13 +1,13 @@
 # Agentic Browser — multi-platform skill installer (Windows PowerShell)
 # Usage:
-#   irm https://raw.githubusercontent.com/OWNER/agentic-browser/main/install/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/BrendownFerreira/agentic-browser/main/install/install.ps1 | iex
 #   .\install\install.ps1 -Target all -From .
 param(
   [ValidateSet("all", "grok", "claude", "cursor", "codex", "agents", "cli")]
   [string]$Target = "all",
   [string]$From = "",
   [string]$Ref = "main",
-  [string]$RepoUrl = "https://github.com/OWNER/agentic-browser.git"
+  [string]$RepoUrl = "https://github.com/BrendownFerreira/agentic-browser.git"
 )
 
 $ErrorActionPreference = "Stop"

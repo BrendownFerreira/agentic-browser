@@ -2,7 +2,7 @@
 # Agentic Browser — multi-platform skill installer (Unix/macOS/Linux)
 set -euo pipefail
 
-REPO_URL_DEFAULT="https://github.com/OWNER/agentic-browser.git"
+REPO_URL_DEFAULT="https://github.com/BrendownFerreira/agentic-browser.git"
 SKILL_NAME="agentic-browser"
 VERSION_TAG="${AGENTIC_BROWSER_REF:-main}"
 
@@ -11,7 +11,7 @@ usage() {
 Agentic Browser installer
 
 Usage:
-  curl -fsSL https://raw.githubusercontent.com/OWNER/agentic-browser/main/install/install.sh | bash
+  curl -fsSL https://raw.githubusercontent.com/BrendownFerreira/agentic-browser/main/install/install.sh | bash
   ./install/install.sh [--target all|grok|claude|cursor|codex|agents|cli] [--from DIR|URL] [--ref REF]
 
 Targets (skills directories):

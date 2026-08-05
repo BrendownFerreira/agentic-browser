@@ -31,10 +31,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/OWNER/agentic-browser"
-Documentation = "https://github.com/OWNER/agentic-browser#readme"
-Repository = "https://github.com/OWNER/agentic-browser"
-Issues = "https://github.com/OWNER/agentic-browser/issues"
+Homepage = "https://github.com/BrendownFerreira/agentic-browser"
+Documentation = "https://github.com/BrendownFerreira/agentic-browser#readme"
+Repository = "https://github.com/BrendownFerreira/agentic-browser"
+Issues = "https://github.com/BrendownFerreira/agentic-browser/issues"
 
 [project.scripts]
 agentic-browser = "ab:main"

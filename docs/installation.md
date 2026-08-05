@@ -9,7 +9,7 @@
 ## From a local clone (development)
 
 ```bash
-git clone https://github.com/OWNER/agentic-browser.git
+git clone https://github.com/BrendownFerreira/agentic-browser.git
 cd agentic-browser
 ```
 
@@ -30,18 +30,16 @@ agentic-browser doctor
 
 ## From GitHub (end users)
 
-Replace `OWNER` with the GitHub user or org that hosts the repo.
-
 **Windows**
 
 ```powershell
-irm https://raw.githubusercontent.com/OWNER/agentic-browser/main/install/install.ps1 | iex
+irm https://raw.githubusercontent.com/BrendownFerreira/agentic-browser/main/install/install.ps1 | iex
 ```
 
 Or clone + install:
 
 ```powershell
-git clone https://github.com/OWNER/agentic-browser.git
+git clone https://github.com/BrendownFerreira/agentic-browser.git
 cd agentic-browser
 .\install\install.ps1 -Target all -From .
 ```
@@ -49,7 +47,7 @@ cd agentic-browser
 **macOS / Linux**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/OWNER/agentic-browser/main/install/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/BrendownFerreira/agentic-browser/main/install/install.sh | bash
 ```
 
 ## Targets
@@ -76,11 +74,11 @@ Managed skill + metadata:
 Re-run the installer against the repo (or GitHub URL). This overwrites the managed skill and agent skill copies.
 
 ```powershell
-.\install\update.ps1 -RepoUrl https://github.com/OWNER/agentic-browser.git -Ref main
+.\install\update.ps1 -RepoUrl https://github.com/BrendownFerreira/agentic-browser.git -Ref main
 ```
 
 ```bash
-AGENTIC_BROWSER_REPO=https://github.com/OWNER/agentic-browser.git ./install/update.sh
+AGENTIC_BROWSER_REPO=https://github.com/BrendownFerreira/agentic-browser.git ./install/update.sh
 ```
 
 ## Uninstall
