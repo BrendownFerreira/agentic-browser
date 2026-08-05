@@ -1,0 +1,56 @@
+# --- Never publish agent harness / private AI config ---
+.grok/
+.agents/
+.agent/
+.claude/
+.cursor/
+.codex/
+.planning/
+AGENTS.md
+agents.md
+CLAUDE.md
+Claude.md
+.cursorrules
+.continue/
+.windsurf/
+.gemini/
+.aider*
+.copilot/
+
+# Runtime / local browser state
+.agentic-browser/
+**/.agentic-browser/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test / local artifacts
+*.log
+tmp/
+temp/
+dist/
+build/
+.playwright/
+test-results/
+screenshots/
+reports/
+
+# Secrets
+*.pem
+credentials.json
+storage.json

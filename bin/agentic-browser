@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# Launcher — resolves skill scripts relative to install or repo root.
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+# Prefer installed skill clone under ~/.agentic-browser/skill
+if [[ -f "${HOME}/.agentic-browser/skill/scripts/ab.py" ]]; then
+  exec python3 "${HOME}/.agentic-browser/skill/scripts/ab.py" "$@"
+fi
+if [[ -f "${ROOT}/skill/scripts/ab.py" ]]; then
+  exec python3 "${ROOT}/skill/scripts/ab.py" "$@"
+fi
+echo "agentic-browser: skill scripts not found. Re-run install." >&2
+exit 1

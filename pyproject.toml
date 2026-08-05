@@ -1,0 +1,43 @@
+[project]
+name = "agentic-browser"
+version = "0.1.0"
+description = "Sandboxed Chromium browser skill and CLI for coding agents (visual QA, no MCP)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Agentic Browser contributors" }]
+keywords = [
+  "agent",
+  "coding-agent",
+  "playwright",
+  "browser",
+  "visual-qa",
+  "skill",
+  "grok",
+  "claude",
+  "codex",
+  "headless",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = [
+  "playwright>=1.49.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/OWNER/agentic-browser"
+Documentation = "https://github.com/OWNER/agentic-browser#readme"
+Repository = "https://github.com/OWNER/agentic-browser"
+Issues = "https://github.com/OWNER/agentic-browser/issues"
+
+[project.scripts]
+agentic-browser = "ab:main"
+
+# Packaging note: primary distribution is the skill tree + install scripts.
+# Optional pip entry can be added later by exposing skill/scripts as a package.
